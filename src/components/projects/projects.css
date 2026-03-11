@@ -1,0 +1,230 @@
+.projects-container {
+  min-height: 100vh;
+  margin: 10px;
+}
+.skills h3 {
+  margin-top: 20px;
+  font-weight: bolder;
+}
+.projects {
+  margin: 25px;
+}
+.projects .skills {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.skills-logo {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  width: 80%;
+}
+.skills-logo img {
+  width: 80px;
+  height: 80px;
+  margin: 20px;
+}
+@media (max-width: 991.98px) {
+  .project-introduction p {
+    width: 100%;
+    font-size: 12px;
+  }
+  .scrollable-content {
+    height: 80%;
+    overflow-y: auto;
+  }
+}
+
+/*project card design*/
+.projects-container-grid {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.laptop-card {
+  width: 30%;
+  background: linear-gradient(180deg, #0d0547, #060023);
+  border-radius: 10px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.5);
+  margin: 20px;
+  padding: 10px;
+  text-align: justify;
+  color: white;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+.laptop-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0px 8px 20px rgba(255, 255, 255, 0.3);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  cursor: pointer;
+}
+
+.laptop-top {
+  position: relative;
+  background: #1f1f2f;
+  border-radius: 10px 10px 0 0;
+}
+
+.screen {
+  width: 100%;
+  height: 230px;
+  border: 2px solid #fff;
+  border-radius: 8px;
+  background: black;
+}
+.laptop-card:hover .screen {
+  transform: scale(1.02);
+}
+.screen-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.laptop-bottom {
+  padding: 15px;
+}
+
+.project-name {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.project-description {
+  font-size: 0.9rem;
+  color: #ccc;
+  margin-bottom: 15px;
+}
+
+.links-container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.project-link {
+  text-decoration: none;
+  font-size: 0.9rem;
+  padding: 8px 12px;
+  border-radius: 5px;
+  font-weight: bold;
+  color: #fff;
+  transition: background-color 0.3s ease;
+}
+
+.project-link.github {
+  background-color: #24292e;
+}
+
+.project-link.live {
+  background-color: #2d7dd2;
+}
+
+.project-link:hover {
+  opacity: 0.9;
+}
+
+.laptop-bottom {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.links-container {
+  margin: 10px 0;
+  display: flex;
+  gap: 15px;
+}
+
+.tech-stack {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.tech-item {
+  font-size: 0.9rem;
+  font-weight: bold;
+  padding: 3px 8px;
+  border-radius: 5px;
+  background-color: #f4f4f40c;
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+.tech-item:hover {
+  background-color: #333;
+  color: #ffffff;
+}
+
+.text-success {
+  color: #28a745;
+}
+
+.text-info {
+  color: #17a2b8;
+}
+
+.text-danger {
+  color: #dc3545;
+}
+
+/******************************************************/
+
+@media (max-width: 767px) {
+  .laptop-card {
+    width: 90%;
+    margin: 10px 0;
+  }
+
+  .project-name {
+    font-size: 1rem;
+  }
+
+  .project-description {
+    font-size: 0.85rem;
+  }
+
+  .tech-item {
+    font-size: 0.8rem;
+    padding: 3px 6px;
+  }
+  .skills-logo {
+    width: 100%;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .laptop-card {
+    width: 45%;
+    margin: 15px;
+  }
+
+  .project-name {
+    font-size: 1.1rem;
+  }
+
+  .project-description {
+    font-size: 0.9rem;
+  }
+
+  .tech-item {
+    font-size: 0.9rem;
+  }
+}
+
+@media (min-width: 1025px) {
+  .laptop-card {
+    width: 30%;
+    margin: 20px;
+  }
+}
